@@ -133,7 +133,7 @@ Community contributions are welcome. Share corrections, improve the documentatio
 
 Areas of expertise: Microsoft 365, Microsoft Copilot Studio, Power Platform, AI solutions, Modern Workplace, and solution architecture.
 
-GitHub: [mnbatista](https://github.com/mnbatista)
+LinkedIn: [maycon-novaes](https://www.linkedin.com/in/maycon-novaes/)
 
 ## Disclaimer
 
