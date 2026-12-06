@@ -68,4 +68,4 @@ See the [Legacy Sandbox Migration Guide](../migration/legacy-sandbox-overview.md
 
 ---
 
-**Next:** 02-prerequisites.md | ../README.md
+**Next:** [02-prerequisites.md](02-prerequisites.md) | [../README.md](../README.md)

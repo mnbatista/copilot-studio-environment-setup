@@ -267,6 +267,6 @@ Next, you'll perform the final readinessrces
 
 ---
 
-**Previous:** 05-power-platform-environment.md |
-**Next:** 07-environment-validation.md |
-**Home:** ../README.md
+**Previous:** [05-power-platform-environment.md](05-power-platform-environment.md) |
+**Next:** [07-environment-validation.md](07-environment-validation.md) |
+**Home:** [../README.md](../README.md)

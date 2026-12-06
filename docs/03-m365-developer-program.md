@@ -196,6 +196,6 @@ Continue to:
 
 ---
 
-**Previous:** 02-prerequisites.md |
-**Next:** 04-m365-developer-sandbox.md |
-**Home:** ../README.md
+**Previous:** [02-prerequisites.md](02-prerequisites.md) |
+**Next:** [04-m365-developer-sandbox.md](04-m365-developer-sandbox.md) |
+**Home:** [../README.md](../README.md)

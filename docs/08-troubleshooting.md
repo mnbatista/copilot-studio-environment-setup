@@ -288,7 +288,7 @@ Before requesting help, collect:
 
 Continue to:
 
-09-faq.md
+[09-faq.md](09-faq.md)
 
 ---
 
@@ -302,6 +302,6 @@ Continue to:
 
 ---
 
-**Previous:** 07-environment-validation.md |
-**Next:** 09-faq.md |
-**Home:** ../README.md
+**Previous:** [07-environment-validation.md](07-environment-validation.md) |
+**Next:** [09-faq.md](09-faq.md) |
+**Home:** [../README.md](../README.md)

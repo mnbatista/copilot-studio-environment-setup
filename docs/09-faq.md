@@ -279,5 +279,5 @@ Contributions and corrections are welcome!
 
 ---
 
-**Previous:** 08-troubleshooting.md |
-**Home:** ../README.md
+**Previous:** [08-troubleshooting.md](08-troubleshooting.md) |
+**Home:** [../README.md](../README.md)

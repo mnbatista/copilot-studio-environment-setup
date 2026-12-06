@@ -5,7 +5,7 @@ Verify that your Microsoft Copilot Studio development environment is ready.
 **Estimated time:** 3–5 minutes
 
 > [!TIP]
-> Already created a test agent in Chapter 06?
+> Already created a test agent in [Chapter 06](06-copilot-studio-setup.md)?
 > You can reuse it for this validation.
 
 ---
@@ -164,7 +164,7 @@ If one or more required checks failed:
 
 1. Identify the failed check.
 2. Review the related configuration.
-3. Follow the troubleshooting guide.
+3. Follow the [troubleshooting guide](08-troubleshooting.md).
 4. Repeat the validation.
 
 > [!NOTE]
@@ -200,4 +200,4 @@ Continue to:
 
 **Previous:** [06 - Copilot Studio Setup](06-copilot-studio-setup.md) |
 **Next:** [08 - Troubleshooting](08-troubleshooting.md) |
-**Home:** [README](../README
+**Home:** [README](../README.md)

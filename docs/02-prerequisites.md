@@ -47,4 +47,4 @@ Select the option that best describes your situation.
 1. Request access to an approved development environment.
 2. Confirm Copilot Studio licensing and permissions.
 3. Check applicable security and data policies.
-4. Continue to [Copilot Studio Setup](06-copilot
+4. Continue to [Copilot Studio Setup](06-copilot-studio-setup.md).

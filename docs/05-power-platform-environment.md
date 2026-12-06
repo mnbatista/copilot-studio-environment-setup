@@ -247,7 +247,9 @@ Before continuing:
 
 Continue to:
 
-**[06 - Copilot Studio Setup](06-copilot-studio-setupwer Platform Environments Overview](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview)
+**[06 - Copilot Studio Setup](06-copilot-studio-setup.md)**
+
+- [Power Platform Environments Overview](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview)
 - [Create and Manage Environments](https://learn.microsoft.com/en-us/power-platform/admin/create-environment)
 - [Personal Environments](https://learn.microsoft.com/en-us/power-platform/admin/personal-environments-overview)
 - [Control Environment Creation](https://learn.microsoft.com/en-us/power-platform/admin/control-environment-creation)
@@ -255,6 +257,6 @@ Continue to:
 
 ---
 
-**Previous:** 04-m365-developer-sandbox.md |
-**Next:** 06-copilot-studio-setup.md |
-**Home:** ../README.md
+**Previous:** [04-m365-developer-sandbox.md](04-m365-developer-sandbox.md) |
+**Next:** [06-copilot-studio-setup.md](06-copilot-studio-setup.md) |
+**Home:** [../README.md](../README.md)
