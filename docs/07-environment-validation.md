@@ -1,40 +1,203 @@
 # 07 - Environment Validation
 
-## Purpose
+Verify that your Microsoft Copilot Studio development environment is ready.
 
-Perform a basic readiness check before building or testing agents. This page describes what to verify without implying that any test has already been performed.
+**Estimated time:** 3–5 minutes
 
-## Prerequisites
+> [!TIP]
+> Already created a test agent in Chapter 06?
+> You can reuse it for this validation.
 
-- An authorized account, appropriate access and permissions, and a supported browser.
-- An approved tenant and environment, with any required billing and test activity authorized.
-- An approved test agent, or permission to create a disposable test agent.
+---
 
-## Basic check
+## 1. Quick Validation
 
-1. Open [Copilot Studio](https://copilotstudio.microsoft.com) and sign in with the intended account.
-2. Verify the tenant account and select the approved Power Platform environment. Confirm its name against your intended environment and any administrator instructions.
-3. Confirm that the expected agent authoring experience opens. If no approved test agent is available or creation is not authorized, stop here and report the blocker.
-4. Open the approved test agent or create a disposable one using the current Microsoft guidance for its agent type. Use only non-sensitive sample content.
-5. Use the available test or preview experience to send a simple, non-sensitive message. Confirm that a response appears without an access or configuration error; do not treat an answer as proof that all integrations work.
-6. Record the result, agent type, environment, and any sanitized error. Share relevant details with an administrator or support contact if needed, and follow applicable cleanup instructions for disposable resources.
+Complete the following checks:
 
-Publishing is not required for this check. Testing may consume credits depending on the agent type and billing configuration. Do not publish, connect external data, or enable paid services without approval.
+| Check | How to verify | Result |
+|---|---|---|
+| Authentication | Sign in to [Copilot Studio](https://copilotstudio.microsoft.com/) | ☐ |
+| Tenant | Confirm you're using the correct organization | ☐ |
+| Environment | Select your development environment | ☐ |
+| Permissions | Confirm you can create agents | ☐ |
+| Agent creation | Create or open your test agent | ☐ |
+| Agent testing | Send a message using the test panel | ☐ |
+| Licensing | Confirm your trial or license is valid | ☐ |
 
 > [!IMPORTANT]
-> This section requires validation against the latest official Microsoft documentation.
->
-> The creation and test interface, permissions, and billing differ by agent harness and can change. Confirm the intended flow before running the test.
+> Passing these checks confirms basic development readiness.
+> It does not guarantee that every connector, integration,
+> publishing channel, or premium feature is available.
 
-## Screenshot placeholder
+---
 
-A future, sanitized image may illustrate environment selection and the test interface. No screenshot is currently supplied.
+## 2. Test Your Agent
 
-## If a check fails
+Open the **Environment Readiness Agent** created in
+[Chapter 06](06-copilot-studio-setup.md).
 
-Use [troubleshooting](08-troubleshooting.md) and report the specific blocked step. Complete the [technical readiness checklist](../checklists/environment-readiness-checklist.md).
+### Test 1 - Basic Conversation
 
-## Microsoft references
+In the test panel, enter:
 
-- [Get access to Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions)
-- [Test an agent powered by the Microsoft Copilot harness](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-test-bot)
+```text
+Hello! What is your purpose?
+```
+
+**Expected result:**
+
+The agent responds and explains its purpose.
+
+### Test 2 - Instructions
+
+Enter:
+
+```text
+Can you access my SharePoint files?
+```
+
+**Expected result:**
+
+The agent should not claim access to SharePoint
+unless that capability was explicitly configured.
+
+> [!NOTE]
+> AI-generated responses can vary.
+> Evaluate the behavior rather than expecting
+> an exact response.
+
+### Test 3 - Save and Reopen
+
+1. Save your agent.
+2. Return to the agent list.
+3. Open the agent again.
+4. Confirm that its configuration is preserved.
+
+**Expected result:**
+
+The agent remains accessible with its saved configuration.
+
+---
+
+## 3. Optional Integration Checks
+
+Depending on your development goals, you may also
+need to validate additional Microsoft services.
+
+| Service | What to check |
+|---|---|
+| SharePoint Online | Access to a test site and documents |
+| Microsoft Teams | Appropriate access and publishing capabilities |
+| Microsoft Graph | Required permissions and authentication |
+| Power Automate | Ability to create and use supported flows |
+| Dataverse | Required database features and permissions |
+| Connectors | Availability and organizational policy restrictions |
+
+These integrations are **not required** for the
+basic environment validation.
+
+> [!CAUTION]
+> Use test data whenever possible.
+> Do not expose confidential organizational information
+> in development agents.
+
+---
+
+## 4. Troubleshooting
+
+If a validation fails, use this table:
+
+| Problem | What to check |
+|---|---|
+| Cannot sign in | Account, tenant, and authentication |
+| Environment missing | Tenant selection and permissions |
+| Cannot create agents | License, environment type, and security roles |
+| Agent creation fails | Error details and environment configuration |
+| Test panel unavailable | Agent experience and access restrictions |
+| Agent doesn't respond | Agent configuration and service status |
+| Integration fails | Connector permissions, authentication, and policies |
+
+For additional guidance, see
+[08 - Troubleshooting](08-troubleshooting.md).
+
+---
+
+## 5. Final Readiness Checklist
+
+### Identity and Environment
+
+- [ ] I can sign in to Copilot Studio.
+- [ ] I am using the correct tenant.
+- [ ] I can access my development environment.
+- [ ] I have the required permissions.
+
+### Agent Development
+
+- [ ] I successfully created a test agent.
+- [ ] I can open and edit the agent.
+- [ ] I can test a conversation.
+- [ ] I can save and reopen the agent.
+
+### Licensing and Security
+
+- [ ] I have verified my license or trial.
+- [ ] I understand applicable billing restrictions.
+- [ ] I am using appropriate test data.
+- [ ] I have reviewed relevant organizational policies.
+
+---
+
+## 6. Validation Result
+
+### ✅ Ready
+
+If all required checks passed:
+
+**Your environment is ready for basic Microsoft Copilot Studio development!**
+
+You can start building agents and exploring
+additional integrations.
+
+### ⚠️ Action Required
+
+If one or more required checks failed:
+
+1. Identify the failed check.
+2. Review the related configuration.
+3. Follow the troubleshooting guide.
+4. Repeat the validation.
+
+> [!NOTE]
+> Advanced scenarios involving SharePoint,
+> Microsoft Graph, Teams, or other services
+> may require additional permissions,
+> licensing, or configuration.
+
+---
+
+## 7. What's Next?
+
+**Everything working?**
+
+Explore the official
+[Microsoft Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/).
+
+**Something not working?**
+
+Continue to:
+
+[08 - Troubleshooting](08-troubleshooting.md)
+
+---
+
+## Official Microsoft Resources
+
+- [Test Your Agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-test-bot)
+- [Copilot Studio Environments](https://learn.microsoft.com/en-us/microsoft-copilot-studio/environments-first-run-experience)
+- [Get Access to Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions)
+
+---
+
+**Previous:** [06 - Copilot Studio Setup](06-copilot-studio-setup.md) |
+**Next:** [08 - Troubleshooting](08-troubleshooting.md) |
+**Home:** [README](../README

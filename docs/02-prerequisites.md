@@ -1,33 +1,50 @@
 # 02 - Prerequisites
 
-## Purpose
+Everything you need before setting up your Microsoft Copilot Studio development environment.
 
-Use this page to identify the accounts, permissions, service access, and decisions needed before setup. Requirements depend on the tenant, environment, development scenario, region, and chosen Copilot Studio capabilities.
+**Estimated reading time:** 2 minutes
 
-## Before you begin
+## What Do You Need?
 
-1. Identify the capabilities required for your development scenario and any applicable tenant and environment instructions.
-2. Identify an authorized work or school account for the chosen tenant and verify that you can sign in. A Developer Program membership account can differ from the sandbox tenant account.
-3. Confirm that the tenant administrator permits the chosen environment, service, and trial or subscription. Check that the account has the needed environment access and maker permissions; do not request tenant-wide administrator rights simply to develop agents.
-4. Verify Copilot Studio licensing or trial eligibility for the intended features, plus any required consumption billing and cost approval. A Microsoft 365 E5 developer sandbox is not proof of those entitlements.
-5. Use an up-to-date supported browser and a reliable connection. Check the current browser list in Microsoft's access documentation.
-6. Confirm whether your scenario needs Dataverse, connectors, specific regions, data access, or additional permissions; consult an administrator where needed.
-
-## Choose access carefully
-
-The Developer Program is not the same as an E5 sandbox subscription. A Power Platform environment is not a Copilot Studio license. Copilot Studio trials and licensed options have different capabilities and restrictions, and an organizational environment is subject to local policy.
+| Requirement | Description | Check |
+|---|---|---|
+| Microsoft Entra account | Work or school account | [My Account](https://myaccount.microsoft.com/) |
+| Microsoft Entra tenant | Tenant for development | [Entra](https://entra.microsoft.com/) |
+| Power Platform environment | Environment for building agents | [Power Platform](https://make.powerapps.com/) |
+| Copilot Studio access | Trial or appropriate license | [Copilot Studio](https://copilotstudio.microsoft.com/) |
+| Permissions | Access to create agents | Verify in Copilot Studio |
+| Supported browser | Updated Edge, Chrome, Firefox, or Safari | [Requirements](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions) |
 
 > [!IMPORTANT]
-> This section requires validation against the latest official Microsoft documentation.
+> A Microsoft 365 E5 Developer Sandbox is **optional**.
+> It does not automatically include Copilot Studio licensing.
 >
-> Confirm the exact licenses, supported environment type, availability, and costs for your chosen agent type and features before provisioning or purchasing anything.
+> Trial, licensing, and environment availability depend on
+> eligibility and organizational policies.
 
-## Next steps
+---
 
-Continue with [Developer Program eligibility](03-m365-developer-program.md) if using that path, or proceed to [Power Platform environments](05-power-platform-environment.md) for an approved existing tenant. Use the [getting started checklist](../checklists/getting-started-checklist.md) to track progress.
+## Choose Your Setup Path
 
-## Microsoft references
+Select the option that best describes your situation.
 
-- [Get access to Copilot Studio, including browser requirements](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions)
-- [Copilot Studio standard harness licensing and billing](https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing)
-- [Microsoft 365 Developer Program eligibility](https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program)
+### Option A - I Already Have a Microsoft 365 Tenant
+
+1. Sign in to [Copilot Studio](https://copilotstudio.microsoft.com/).
+2. Check your available environments.
+3. Verify your license or trial access.
+4. Continue to [Copilot Studio Setup](06-copilot-studio-setup.md).
+
+### Option B - I Need a Development Tenant
+
+1. Check [Microsoft 365 Developer Program](03-m365-developer-program.md).
+2. Verify your eligibility for a developer sandbox.
+3. Follow the [Sandbox Setup Guide](04-m365-developer-sandbox.md).
+4. Configure your [Power Platform Environment](05-power-platform-environment.md).
+
+### Option C - I'm Using a Corporate Environment
+
+1. Request access to an approved development environment.
+2. Confirm Copilot Studio licensing and permissions.
+3. Check applicable security and data policies.
+4. Continue to [Copilot Studio Setup](06-copilot

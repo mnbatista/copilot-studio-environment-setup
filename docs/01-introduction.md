@@ -1,31 +1,71 @@
 # 01 - Introduction
 
-## Purpose
+Welcome to the **Microsoft Copilot Studio Development Environment Setup Guide**.
 
-This guide helps you prepare a suitable Microsoft Copilot Studio development environment for building and testing agents. It is a foundation, not a substitute for current Microsoft documentation or applicable administrator instructions.
+This open-source guide helps developers, makers, and solution architects set up and validate a development environment for building AI agents with Microsoft Copilot Studio.
 
-## Understand the layers
+**Estimated reading time:** 1 minute
 
-- **Account:** the identity you use to sign in; program membership and tenant administration can use different accounts.
-- **Tenant:** the Microsoft Entra and Microsoft 365 organizational boundary containing users and subscriptions.
-- **Power Platform environment:** a workspace within a tenant where resources are created and governed.
-- **Copilot Studio access:** the entitlement, permissions, and potentially billing needed for the specific features you intend to use.
+---
 
-A developer sandbox can supply a separate tenant, but does not by itself guarantee Copilot Studio access. An approved organizational development environment can be an alternative.
+## What You'll Find Here
 
-## Choose a path
+This repository provides step-by-step instructions to:
 
-1. Identify the features you need and whether an appropriate environment is already available.
-2. If using your organization, obtain approval and follow its security and data policies.
-3. If considering a Microsoft 365 developer sandbox, check your eligibility and the current setup and billing requirements.
-4. Confirm the Power Platform environment and Copilot Studio entitlements independently.
-5. Validate access before development; do not use production resources or sensitive data without authorization.
+- Understand the requirements for Copilot Studio development.
+- Set up a Microsoft 365 development tenant, when needed.
+- Configure a Power Platform environment.
+- Get access to Microsoft Copilot Studio.
+- Validate your environment before building agents.
+- Troubleshoot common setup issues.
 
-## Continue
+---
 
-Start with [prerequisites](02-prerequisites.md). For a legacy sandbox, see the [migration overview](../migration/legacy-sandbox-overview.md).
+## Understanding the Basics
 
-## Microsoft reference
+Before getting started, understand these four components:
 
-- [Microsoft 365 Developer Program](https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program)
-- [Get access to Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions)
+| Component | What it means |
+|---|---|
+| **Account** | Your work or school identity used to sign in. |
+| **Tenant** | Your Microsoft Entra organization. |
+| **Environment** | The Power Platform workspace where you build agents. |
+| **Copilot Studio Access** | The licensing, permissions, and service access needed to create agents. |
+
+> [!IMPORTANT]
+> A Microsoft 365 Developer Sandbox is optional and does not automatically include Copilot Studio licensing.
+
+---
+
+## How to Use This Guide
+
+**New to Copilot Studio?**
+
+Start with the [Prerequisites](02-prerequisites.md) to identify what you need.
+
+**Need a development tenant?**
+
+Follow the [Microsoft 365 Developer Program Guide](03-m365-developer-program.md).
+
+**Already have a tenant?**
+
+Go directly to [Power Platform Environment Setup](05-power-platform-environment.md).
+
+**Ready to configure Copilot Studio?**
+
+Continue to [Copilot Studio Setup](06-copilot-studio-setup.md).
+
+**Migrating from a legacy sandbox?**
+
+See the [Legacy Sandbox Migration Guide](../migration/legacy-sandbox-overview.md).
+
+---
+
+## Official Resources
+
+- [Microsoft Copilot Studio Documentation](httpsicrosoft-365-developer-program)
+- [Power Platform Documentation](https://learn.microsoft.com/en-us/power-platform/admin/)
+
+---
+
+**Next:** 02-prerequisites.md | ../README.md
