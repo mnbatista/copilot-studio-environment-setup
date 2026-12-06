@@ -1,0 +1,30 @@
+# Operating system and editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.swp
+*~
+
+# Local VS Code settings
+.vscode/
+*.code-workspace
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+credentials.json
+secrets.json
+
+# PowerShell local output and history
+*.ps1xml.local
+*.clixml
+ConsoleHost_history.txt
+transcript*.txt
