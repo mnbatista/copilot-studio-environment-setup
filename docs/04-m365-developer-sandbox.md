@@ -277,3 +277,9 @@ a suitable Power Platform environment for Copilot Studio.
 - [Developer Program FAQ](https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program-faq)
 - [Developer Program Updates - November 2026](https://devblogs.microsoft.com/microsoft365dev/microsoft-365-developer-program-updates-new-sandbox-options-and-retirement-of-legacy-sandboxes/)
 - [Legacy Sandbox Retirement FAQ](https://learn.microsoft.com/en-us
+
+---
+
+**Previous:** [03 - Developer Program](03-m365-developer-program.md) |
+**Next:** [05 - Power Platform Environment](05-power-platform-environment.md) |
+**Home:** [README](../README.md)
