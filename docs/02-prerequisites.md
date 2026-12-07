@@ -48,3 +48,9 @@ Select the option that best describes your situation.
 2. Confirm Copilot Studio licensing and permissions.
 3. Check applicable security and data policies.
 4. Continue to [Copilot Studio Setup](06-copilot-studio-setup.md).
+
+---
+
+**Previous:** [01 - Introduction](01-introduction.md) |
+**Next:** [03 - Developer Program](03-m365-developer-program.md) |
+**Home:** [README](../README.md)
